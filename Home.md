@@ -1,4 +1,4 @@
-[Читать это по-русски (Read this in Russian)](Как использовать)
+[Читать это по-русски (Read this in Russian)](Как-использовать)
 
 ## Introduction
 
