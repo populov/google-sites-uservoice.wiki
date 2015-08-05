@@ -1,12 +1,12 @@
-# Method 1: Customized gadget
+# Embed Method 1: Customized Gadget
 
 Here are many steps, but all of them are very simple (I'd even say elementary).
 
-1. Download or copy the code of the [template of customizable gadget XML](https://code.google.com/p/google-sites-uservoice/source/browse/uservoice-gadget-custom.xml).
+1. Download or copy the code of the [template of customizable gadget XML](https://github.com/populov/google-sites-uservoice/raw/master/uservoice-gadget-custom.xml).
 1. Go to Uservoice admin console to generate the script code for classic widget: **Settings -> Channels -> Embed Uservoice on your website -> Embed the Classic Widget directly on your page**.
 1. Adjust the widget settings as you need.
 1. Copy the generated script code
-1. Open the XML file, downloaded at step 1 and replace the text inside the CDATA section (find and replace 3 lines, starting with "REPLACE THIS TEXT WITH YOUR SCRIPT..." ). You will get something like this: [uservoice-gadget-custom-demo.xml](https://code.google.com/p/google-sites-uservoice/source/browse/uservoice-gadget-custom-demo.xml)
+1. Open the XML file, downloaded at step 1 and replace the text inside the CDATA section (find and replace 3 lines, starting with "REPLACE THIS TEXT WITH YOUR SCRIPT..." ). You will get something like this: [uservoice-gadget-custom-demo.xml](https://github.com/populov/google-sites-uservoice/raw/master/uservoice-gadget-custom-demo.xml)
 1. Save this file and upload it to your own hosting. For example, I preffer to attach this file to a "feedback" Google Site page, where my feedback Widget will be located.
 1. Copy a link to uploaded file.
 1. Open for editing a Google Sites page, where you want to embed the Uservoice feedback form.
@@ -21,6 +21,7 @@ Here are many steps, but all of them are very simple (I'd even say elementary).
 Just replace hosted gadget XML with the new one.
 
 For example, if you attached gadget XML to your Google Sites page, do this: 
+
 1. Go to Uservoice console, regenerate integration script and save it in a new gadget XML file as described above.
 1. Go to Google Site management, find Attachments section (where all attachments from all pages are visisble)
 1. Select an old gagget file and choose **Replace**
